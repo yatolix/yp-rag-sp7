@@ -1,0 +1,9 @@
+Chunking Summary
+================
+Input directory: knowledge_base
+Number of articles: 54
+Total chunks: 160
+Average chunks per article: 3.0
+Chunk size: 600 characters
+Chunk overlap: 180 characters
+Output format: jsonl
