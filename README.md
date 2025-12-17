@@ -1,2 +1,4 @@
 # yp-rag-sp7
-Yandex Practicum Sprint 7 RAG bot
+
+Все описания в файле проекта - `Project_template.md`.
+
